@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Brian Andrada Ferrer — Portfolio showcasing projects and skills">
+<title>Brian Andrada Ferrer — Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* Reset */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; line-height: 1.6; transition: background 0.3s, color 0.3s; }
+
+  a { text-decoration: none; color: inherit; }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+  /* Skip link */
+  .skip-link { position: absolute; top: -40px; left: 0; background: #000; color: #fff; padding: 8px; z-index: 100; }
+  .skip-link:focus { top: 0; }
+
+  /* Header */
+  .site-header { position: sticky; top: 0; z-index: 50; background: rgba(0,0,0,0.6); backdrop-filter: blur(10px); padding: 1rem 0; }
+  .site-header__inner { display: flex; justify-content: space-between; align-items: center; }
+  .site-title { font-size: 1.75rem; font-weight: 700; }
+  .site-nav ul { display: flex; gap: 1rem; list-style: none; }
+  .site-nav a { padding: 0.5rem 1rem; border-radius: 8px; transition: background 0.3s; }
+  .site-nav a:hover { background: rgba(255,255,255,0.1); }
+
+  #theme-toggle { background: none; border: none; font-size: 1.25rem; cursor: pointer; }
+
+  /* Hero/About Section */
+  .about { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2rem; padding: 6rem 0; text-align: center; }
+  .profile__img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 4px solid currentColor; box-shadow: 0 0 20px rgba(0,0,0,0.5); transition: transform 0.3s; }
+  .profile__img:hover { transform: scale(1.05); }
+  .about__text { max-width: 600px; }
+  .about__text h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .about__text p { font-size: 1.1rem; margin-bottom: 1rem; }
+
+  /* Projects Section */
+  .projects__list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; list-style: none; }
+  .project-card { background: rgba(255,255,255,0.05); border-radius: 16px; backdrop-filter: blur(10px); padding: 2rem; transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; }
+  .project-card:hover { transform: translateY(-10px) scale(1.03); box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+  .project-card h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+  .project-card p { color: #ccc; }
+  .btn { display: inline-block; margin-top: 1rem; padding: 0.5rem 1.25rem; background: linear-gradient(90deg,#6f3ae1,#2554a6); color: #ccebf9; border-radius: 8px; font-weight: 600; transition: transform 0.3s; }
+  .btn:hover { transform: scale(1.05); }
+
+  /* Footer */
+  .site-footer { text-align: center; padding: 3rem 2rem; }
+  .site-footer a { color: #3200fc; text-decoration: underline; }
+
+  /* Themes */
+  :root {
+    --bg-light: #f9f9f9;
+    --text-light: #222;
+    --bg-dark: #121212;
+    --text-dark: #eee;
+  }
+
+  [data-theme="light"] { background: var(--bg-light); color: var(--text-light); }
+  [data-theme="light"] .site-header, [data-theme="light"] .site-footer { background: rgba(255,255,255,0.8); color: var(--text-light); }
+  [data-theme="dark"] { background: var(--bg-dark); color: var(--text-dark); }
+  [data-theme="dark"] .site-header, [data-theme="dark"] .site-footer { background: rgba(0,0,0,0.6); color: var(--text-dark); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <h1 class="site-title">Brian Andrada Ferrer</h1>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" aria-label="Toggle dark/light theme">🌙</button>
+  </div>
+</header>
+
+<main id="main-content">
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <figure>
+      <img src="https://scontent.fbag1-2.fna.fbcdn.net/v/t39.30808-1/473671851_2221551921573152_849804938079564047_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=106&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEjYqwgH8QBV2s7Rtm6VbahPn5LvhMTys4-fku-ExPKzipvyDcarEqZr37xRb7aTjo6-wH_M44wHPJknSoeScrI&_nc_ohc=DHjm8DKXRmoQ7kNvwEtPSpM&_nc_oc=AdnTII_Zw2qQnV3rdp3rLsqMkvA2dCe6uufeJrEcn1Dr6uk8YrJXTpDUPsnpds1OrL8&_nc_zt=24&_nc_ht=scontent.fbag1-2.fna&_nc_gid=o1JO0gEGwG5aelrRAC6NdA&oh=00_AfZEWX_JL4m2w-dzH167gg7_aQqi6rAkhRhIOYFWo2EvpA&oe=68C97BC5" alt="Portrait of John Marc Ramos" class="profile__img">
+    </figure>
+    <div class="about__text">
+      <h2>About Me</h2>
+      <p>Hi, I’m <strong>Brian Andrada Ferrer</strong>, an IT student passionate about building accessible, responsive web interfaces. I focus on semantic HTML, maintainable CSS, and keyboard-first accessibility.</p>
+      <p>I enjoy turning ideas into interactive digital experiences that are both functional and visually appealing.</p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h2>Projects</h2>
+      <ul class="projects__list">
+        <li class="project-card">
+          <article>
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal portfolio website showcasing projects using HTML, CSS, and JavaScript.</p>
+            <a class="btn" href="#" target="_blank" rel="noopener">View Project</a>
+          </article>
+        </li>
+        <li class="project-card">
+          <article>
+            <h3>Task Management App</h3>
+            <p>A full-stack task manager built with Laravel and Vue.js, featuring user authentication and real-time updates.</p>
+            <a class="btn" href="#" target="_blank" rel="noopener">View Project</a>
+          </article>
+        </li>
+        <li class="project-card">
+          <article>
+            <h3>Scan2Earn</h3>
+            <p>A Laravel-based system for Scan2Earn.</p>
+            <a class="btn" href="#" aria-disabled="true">Coming Soon</a>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<footer id="contact" class="site-footer">
+  <div class="container site-footer__inner">
+    <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+    <p><i class="fas fa-phone"></i> Phone: <a href="tel:09487314858">09487314858</a></p>
+    <p><i class="fab fa-instagram"></i> Instagram: <a href="https://www.instagram.com/chog_kie/">brian</a></p>
+    <p><i class="fab fa-facebook"></i> Facebook: <a href="https://www.facebook.com/ferrer016" target="_blank" rel="noopener">Brian Andrada Ferrer</a></p>
+    <p>&copy; 2025 Brian Andrada Ferrer</p>
+  </div>
+</footer>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<script>
+const toggleButton = document.getElementById('theme-toggle');
+const savedTheme = localStorage.getItem('theme') || 'light';
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  toggleButton.textContent = theme === 'dark' ? '☀️' : '🌙';
+  localStorage.setItem('theme', theme);
+}
+
+applyTheme(savedTheme);
+
+toggleButton.addEventListener('click', () => {
+  const current = document.documentElement.getAttribute('data-theme');
+  applyTheme(current === 'dark' ? 'light' : 'dark');
+});
+</script>
+</body>
+</html>
